@@ -1,0 +1,185 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+.register-container{
+  background-color: rgb(224, 254, 253);
+  width: 25%;
+  height: auto;
+  padding: 20px;
+  text-align: center;
+  margin: 4% auto;
+  box-shadow: 5px 5px 10px rgb(85, 85, 85);
+  border-radius: 10px;
+}
+.login-container{
+  background-color: rgb(224, 254, 253);
+  width: 25%;
+  height: auto;
+  padding: 20px;
+  text-align: center;
+  margin: 8% auto;
+  box-shadow: 5px 5px 10px rgb(85, 85, 85);
+  border-radius: 10px;
+}
+.input{
+  padding: 12px 90px 12px 10px;
+  text-align: left;
+  border: none;
+  border-radius: 7px;
+  margin-top: 20px;
+}
+.input::placeholder{
+  font-size: 15px;
+}
+.submit-button{
+  background-color: rgb(101, 247, 101);
+  padding: 10px 25px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-top: 20px;
+}
+a{
+  text-decoration: none;
+}
+h1{
+  text-align: center;
+}
+h2, h3 {
+    text-align: center;
+}
+.container{
+  max-width: 400px;
+  width: 25%;
+  height: auto;
+  margin: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  background-color: rgb(224, 254, 253);
+  padding: 30px;
+  margin: 3% auto;
+  box-shadow: 5px 5px 10px rgb(85, 85, 85);
+  border-radius: 10px;
+}
+.popup{
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+.popup-box{
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+textarea{
+  border: solid 2px black;
+  width: 80%;
+  height: auto;
+  padding: 10px;
+  border-radius: 8px;
+}
+.container-input{
+  font-weight: bold;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(234, 234, 234);
+}
+.file-upload input[type="file"] {
+  display: none;   /* default "Choose File" hide */
+}
+#fileName{
+  font-size: 13px;
+  margin-left: 5px;
+}
+.name{
+  background-color: rgb(224, 254, 253);
+  padding: 8px;
+  cursor: pointer;
+}
+.name:hover{
+  background-color: rgb(234, 234, 234);
+  padding: 8px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease-in-out;
+}
+.schedule-btn{
+  background-color: rgb(101, 247, 101);
+  padding: 10px 25px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+.schedule-btn:hover{
+  background-color: rgb(128, 249, 128);
+  padding: 10px 25px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-top: 20px;
+}
+ul{ 
+  padding: 0; 
+}
+li{ 
+  list-style: none; 
+  margin: 6px 0; 
+  background: #fff; 
+  padding: 8px; 
+  border-radius: 5px; 
+}
+.file-wrap{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.file-label{
+  font-size: 16px;
+}
+
+.file-btn{
+  background: rgb(101, 247, 101);
+  color: #000;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.file-btn:hover{
+  background: rgb(128, 249, 128);
+}
+
+#song-name{
+  font-size: 13px;
+  color: #333;
+}
+/* delete button inside list */
+#list li button{
+  background-color: #d5d5d5;   /* background */
+  padding: 10px 15px;            /* padding */
+  border: none;                /* border remove */
+  border-radius: 6px;          /* rounded */
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+/* hover effect */
+#list li button:hover{
+  background-color: #e1e1e1;
+  color: white;
+}

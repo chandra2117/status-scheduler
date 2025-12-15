@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Welcome to our page!!!</h1>
+
+<div class="register-container">
+  <h1>Register</h1>
+
+  <form id="regForm">
+    <input class="input" type="text" id="username" placeholder="Username" required><br><br>
+    <input class="input" type="password" id="password" placeholder="Password" required><br><br>
+    <input class="input" type="email" id="email" placeholder="Email" required><br><br>
+    <input class="input" type="tel" id="phone" placeholder="Phone Number" required><br><br>
+    <button type="submit" class="submit-button">Register</button>
+  </form>
+
+  <p>Already have an account? <a href="login.html">Login</a></p>
+</div>
+
+<script>
+document.getElementById("regForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let username = document.getElementById("username").value.trim();
+  let password = document.getElementById("password").value.trim();
+  let email = document.getElementById("email").value.trim();
+  let phone = document.getElementById("phone").value.trim();
+
+  let users = JSON.parse(localStorage.getItem("users")) || {};
+
+  if (users[username]) {
+    alert("Username already exists");
+    return;
+  }
+
+  users[username] = {
+    password: password,
+    email: email,
+    phone: phone
+  };
+
+  localStorage.setItem("users", JSON.stringify(users));
+  alert("Registered successfully!");
+  window.location.href = "login.html";
+});
+</script>
+
+</body>
+</html>

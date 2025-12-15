@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Status Scheduler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Status Scheduler</h2>
+
+<div class="container">
+  <textarea id="status" placeholder="What to schedule?"></textarea>
+  <input class="container-input" type="datetime-local" id="time"> 
+  <div class="file-wrap">
+  <span class="file-label">Alarm song</span>
+
+  <input type="file" id="song" accept="audio/*" hidden>
+  <label for="song" class="file-btn">Choose File</label>
+
+  <span id="song-name"></span>
+</div>
+
+
+  <button class="schedule-btn" onclick="saveStatus()">Schedule</button>
+
+  <h3>Scheduled</h3>
+  <ul id="list"></ul>
+</div>
+
+<!-- AUDIO -->
+<audio id="alarmSound"></audio>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+  <div class="popup-box">
+    <p id="popupText"></p>
+    <button onclick="stopAlarm()">OK</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+  if (!localStorage.getItem("loggedInUser")) {
+    window.location.href = "login.html";
+  }
+</script>
+
+</body>
+</html>

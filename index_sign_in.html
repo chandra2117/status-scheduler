@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Welcome to our page!!!</h1>
+
+<div class="login-container">
+  <h1>Login</h1>
+
+  <form id="loginForm">
+    <input class="input" type="text" id="username" placeholder="Username" required><br><br>
+    <input class="input" type="password" id="password" placeholder="Password" required><br><br>
+    <button type="submit" class="submit-button">Login</button>
+  </form>
+
+  <p>Don't have an account? <a href="register.html">Register</a></p>
+</div>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let username = document.getElementById("username").value.trim();
+  let password = document.getElementById("password").value.trim();
+
+  let users = JSON.parse(localStorage.getItem("users")) || {};
+
+  if (users[username] && users[username].password === password) {
+    alert("Login successful!");
+    localStorage.setItem("loggedInUser", username);
+    window.location.href = "index.html";
+  } else {
+    alert("Invalid username or password");
+  }
+});
+</script>
+
+</body>
+</html>
